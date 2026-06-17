@@ -1,0 +1,68 @@
+<html><head>
+<title>student ragistration form </title>
+</head>
+<body bgcolor="pink">
+<center><h1>student ragistration form </h1>
+</center>
+<table align="center"cellpadding="10"bordar="5"
+<!..........first name ........................>
+<tr>
+<td> name </td>
+<td><input type="text"name="first_name"maxlength="30"/>
+(max 30 charcaters a-zand A-Z)
+</td>
+</tr>
+
+
+<!-----cource applied for----------------------> 
+<tr>
+<td>cource applied </td>
+<td>
+<select name="cource">
+<option value="mca">mca</option>
+<option value="BCA">BCA</OPTION>
+<option value="pgdca">pgdca</option>
+<option value="olevel">olevel</option>
+</select>
+</td>
+</tr>
+<!---------gender---------->
+<tr>
+<td>gender</td>
+<td>
+male <input type="radio" name="gender" value-="male"/> 
+female <input type="radio" name="gender"value="female"/>
+</td>
+</tr>
+<!--------addresh-------->
+<tr>
+<td>address</br></br></br></td>
+<td><textarea name="addresh"rows="4"cols="30"></textarea></td>
+</tr>
+<!----------------country------------------------>
+<tr>
+<td>country</td>
+<td><input  type="text"name="country"value="india" readonly="readonly" />
+</td>
+</tr>
+<!------------hobbies--------->
+<tr>
+<td>hobbies<br/><br/><br/></td>
+<td>
+<input type="cheack box" name="hobby__drawing"value="drawaing"/>
+<input type="cheack box" name="hobby__singing"value="singing"/>
+<input type="cheack box" name="hobby__dancing"value="dancing"/>
+<input type="cheack box" name="hobby__cooking"value="cooking"/>
+</td>
+</tr>
+<!-----submit and reset--------------------------------->
+<tr>
+<td clospan="2"align="center">
+<input type="submit"value="submit">
+<input type="reset"value="reset">
+</td>
+</tr>
+</table>
+</form>
+</body>
+</html>
